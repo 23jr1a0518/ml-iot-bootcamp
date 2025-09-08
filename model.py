@@ -5,7 +5,7 @@ from sklearn.metrics import accuracy_score
 import pickle
 
 def generateAI():
-    data = pd.read_csv("data.csv")
+    data = pd.read_csv("Data.csv")
     X = data.iloc[:, :-1].values
     y = data.iloc[:, -1].values
     X = X.reshape(-1, 1)
@@ -16,3 +16,4 @@ def generateAI():
     accuracy_score(y_test, y_ai)
     pickle.dump(ai,open('ai.pkl','wb'))
     print("Model is created")
+
